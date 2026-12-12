@@ -1,0 +1,9 @@
+name: hello
+on: 
+  push:
+jobs:
+  job-1:
+    runs-on: ubuntu-latest
+    steps:
+    - name: prints a greeting 
+      run: echo "Greetings!!"
