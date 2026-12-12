@@ -1,0 +1,15 @@
+name: workflow that inspects the runner
+on: 
+ push:
+jobs: 
+  job-1:
+    runs-on: ubuntu-latest
+    steps: 
+    - name: check out the repository 
+      uses: actions/checkout@v4
+    - name: print the runner's kernel details
+      run: uname
+    - name: print repository file listing & total files
+      run: |
+        ls -al
+        ls -al | wc -l
